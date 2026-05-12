@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Linux Command Line Documentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <header>Linux Command Line Docs</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Basic_Commands">Basic Commands</a>
+    <a class="nav-link" href="#File_System_Navigation">File System Navigation</a>
+    <a class="nav-link" href="#Permissions_and_Ownership">Permissions and Ownership</a>
+    <a class="nav-link" href="#Shell_Customization">Shell Customization</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>The Linux command line is a powerful interface for controlling your system with text-based commands.</p>
+      <p>Instead of clicking through menus, you type instructions that the shell interprets and executes.</p>
+      <p>This documentation gives you a practical overview focused on real workflows rather than theory.</p>
+      <p>As you read, try each command in a terminal so the concepts stick through muscle memory.</p>
+      <code>echo "Hello, terminal"</code>
+    </section>
+
+    <section class="main-section" id="Basic_Commands">
+      <header>Basic Commands</header>
+      <p>There are a few core commands you will use constantly when working in the shell.</p>
+      <p>These commands help you list files, print your location, and create or remove items.</p>
+      <ul>
+        <li><strong>ls</strong> – list files in the current directory.</li>
+        <li><strong>pwd</strong> – print the working directory path.</li>
+        <li><strong>mkdir</strong> – create a new directory.</li>
+      </ul>
+      <p>Run each command a few times in different folders to see how the output changes.</p>
+      <code>ls -lah</code>
+      <code>mkdir projects</code>
+    </section>
+
+    <section class="main-section" id="File_System_Navigation">
+      <header>File System Navigation</header>
+      <p>Navigating the file system efficiently is essential for any command line workflow.</p>
+      <p>The <code>cd</code> command changes your current directory, letting you move around the tree.</p>
+      <ul>
+        <li><strong>cd /</strong> – go to the root directory.</li>
+        <li><strong>cd ~</strong> – jump to your home directory.</li>
+        <li><strong>cd ..</strong> – move one level up.</li>
+      </ul>
+      <p>Combine navigation with listing commands to build a mental map of your system.</p>
+      <code>cd ~/projects && ls</code>
+    </section>
+
+    <section class="main-section" id="Permissions_and_Ownership">
+      <header>Permissions and Ownership</header>
+      <p>Linux uses permissions to control who can read, write, or execute files and directories.</p>
+      <p>You can inspect permissions with <code>ls -l</code>, which shows flags for each file.</p>
+      <p>Changing permissions is done with <code>chmod</code>, while <code>chown</code> changes ownership.</p>
+      <ul>
+        <li><strong>r</strong> – read permission.</li>
+        <li><strong>w</strong> – write permission.</li>
+        <li><strong>x</strong> – execute permission.</li>
+      </ul>
+      <p>Practice on test files so you understand the impact before touching system paths.</p>
+      <code>chmod +x script.sh</code>
+    </section>
+
+    <section class="main-section" id="Shell_Customization">
+      <header>Shell Customization</header>
+      <p>Customizing your shell makes daily work faster and more enjoyable.</p>
+      <p>You can edit configuration files like <code>~/.bashrc</code> or <code>~/.zshrc</code> to define aliases and prompts.</p>
+      <p>Aliases let you shorten long commands into quick mnemonics that match your workflow.</p>
+      <p>Keep your configuration under version control so you can reuse it across machines.</p>
+      <ul>
+        <li><strong>alias</strong> – create shortcuts for commands.</li>
+        <li><strong>PS1</strong> – environment variable that controls your prompt.</li>
+      </ul>
+      <code>alias ll="ls -lah"</code>
+      <code>export PS1="\u@\h:\w$ "</code>
+    </section>
+  </main>
+</body>
+</html>
